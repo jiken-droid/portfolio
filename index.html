@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jan Keith Ayala — Backend Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="cursor">
+  <div class="cursor-ring" id="cursorRing" style="position:absolute"></div>
+  <div class="cursor-dot" id="cursorDot" style="position:absolute"></div>
+</div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">JKA.DEV</a>
+  <ul class="nav-links">
+    <li><a href="#work">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Hire Me</a>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#work" class="mob-link">Projects</a>
+  <a href="#skills" class="mob-link">Skills</a>
+  <a href="#about" class="mob-link">About</a>
+  <a href="#experience" class="mob-link">Experience</a>
+  <a href="#contact" class="mob-link">Contact</a>
+  <a href="#contact" class="nav-cta mob-link">Hire Me</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <div class="hero-tag">Backend Developer · System Security</div>
+    <h1 class="hero-name">JAN KEITH<br><span>AYALA</span></h1>
+    <p class="hero-title">Building secure systems & powerful APIs</p>
+    <p class="hero-desc">Driven IT student from National University Lipa specializing in Backend Development and System Security. Building scalable web & mobile apps with Laravel, RESTful APIs, and RBAC.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#work">View Projects</a>
+      <a class="btn-ghost" href="#contact">Let's Talk</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="avatar-wrap">
+      <div class="avatar-frame">
+        <img src="pictures/pic.jpg" alt="Jan Keith Ayala" style="width:100%;height:100%;object-fit:cover;object-position:top center;" />
+      </div>
+    </div>
+    <div class="avatar-corner tl"></div>
+    <div class="avatar-corner tr"></div>
+    <div class="avatar-corner bl"></div>
+    <div class="avatar-corner br"></div>
+    <div class="status-badge">
+      <div class="status-dot"></div>
+      Open to Internship
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <span>PHP</span><span>●</span><span>LARAVEL</span><span>●</span><span>JAVASCRIPT</span><span>●</span><span>MYSQL</span><span>●</span><span>REST API</span><span>●</span><span>FLUTTER</span><span>●</span><span>PYTHON</span><span>●</span><span>JAVA</span><span>●</span><span>RBAC</span><span>●</span><span>GIT</span><span>●</span><span>ANDROID STUDIO</span><span>●</span><span>FIREBASE</span><span>●</span><span>TAILWIND CSS</span><span>●</span><span>FIGMA</span><span>●</span>
+    <span>PHP</span><span>●</span><span>LARAVEL</span><span>●</span><span>JAVASCRIPT</span><span>●</span><span>MYSQL</span><span>●</span><span>REST API</span><span>●</span><span>FLUTTER</span><span>●</span><span>PYTHON</span><span>●</span><span>JAVA</span><span>●</span><span>RBAC</span><span>●</span><span>GIT</span><span>●</span><span>ANDROID STUDIO</span><span>●</span><span>FIREBASE</span><span>●</span><span>TAILWIND CSS</span><span>●</span><span>FIGMA</span><span>●</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-num">05+</div>
+    <div class="stat-label">Projects Built</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">400</div>
+    <div class="stat-label">OJT Hours Completed</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">03+</div>
+    <div class="stat-label">Years of Coding</div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<section class="work reveal" id="work">
+  <div class="section-tag">Selected Projects</div>
+  <div class="section-title">WHAT I'VE<br>BUILT</div>
+  <div class="work-grid">
+
+    <div class="work-card">
+      <div class="work-card-bg">
+        <img src="pictures/trails.png" alt="TRAILS Project Screenshot"/>
+      </div>
+      <div class="work-card-overlay">
+        <div class="work-card-cat">Capstone · Web & Mobile · 2025–2026</div>
+        <div class="work-card-title">TRAILS — Allied Health Resource Management System</div>
+        <div class="work-card-desc">Laravel 8 + RESTful APIs + RBAC + QR Code tracking + OpenAI predictive analytics.</div>
+        <span class="work-card-role">Lead Backend & Security</span>
+      </div>
+      <div class="work-card-arrow">↗</div>
+    </div>
+
+    <div class="work-card">
+      <div class="work-card-bg bg2">
+        <img src="pictures/ipaws.png" alt="iPAWS Project Screenshot" />
+      </div>
+      <div class="work-card-overlay">
+        <div class="work-card-cat">Mobile · Imagine Cup · 2024</div>
+        <div class="work-card-title">iPAWS — Pet AI-Powered Wearable System</div>
+        <div class="work-card-desc">Android app with AI Chatbot, Social Media module & activity tracking backend.</div>
+        <span class="work-card-role">Full-stack Mobile Dev</span>
+      </div>
+      <div class="work-card-arrow">↗</div>
+    </div>
+
+    <div class="work-card">
+      <div class="work-card-bg bg3">
+        <img src="pictures/quad8.png" alt="Gym Project Screenshot" />
+      </div>
+      <div class="work-card-overlay">
+        <div class="work-card-cat">Web · Academic · 2025</div>
+        <div class="work-card-title">Quad8 Gym Management System</div>
+        <div class="work-card-desc">Pure PHP system with SQL injection prevention, attendance tracking & payment recording.</div>
+        <span class="work-card-role">Backend & Security Lead</span>
+      </div>
+      <div class="work-card-arrow">↗</div>
+    </div>
+
+    <div class="work-card">
+      <div class="work-card-bg bg4">
+        <img src="pictures/tatakmamay.png" alt="Tatak Mamay Project Screenshot" />
+      </div>
+      <div class="work-card-overlay">
+        <div class="work-card-cat">Web · Academic · 2025</div>
+        <div class="work-card-title">Tatak Mamay — Sportswear Web System</div>
+        <div class="work-card-desc">End-to-end ordering system with automated sales dashboard & bulk jersey logic.</div>
+        <span class="work-card-role">Solo Full-stack Dev</span>
+      </div>
+      <div class="work-card-arrow">↗</div>
+    </div>
+
+    <div class="work-card">
+      <div class="work-card-bg bg5">
+        <img src="pictures/gps.png" alt="Cogeo Project Screenshot" />
+      </div>
+      <div class="work-card-overlay">
+        <div class="work-card-cat">Mobile · Solo · 2024</div>
+        <div class="work-card-title">Cogeo — Batrasco Driver Tracking</div>
+        <div class="work-card-desc">GPS-based real-time fleet tracking app built in Android Studio.</div>
+        <span class="work-card-role">Solo Full-stack Dev</span>
+      </div>
+      <div class="work-card-arrow">↗</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills reveal" id="skills">
+  <div class="section-tag">Expertise</div>
+  <div class="section-title">SKILLS &<br>TOOLS</div>
+  <div class="skills-grid">
+    <div>
+      <div class="skills-list" id="skillsList">
+        <div class="skill-row">
+          <div class="skill-head"><span>PHP / Laravel</span><span class="skill-pct">90%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-head"><span>MySQL / Database Design</span><span class="skill-pct">88%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-head"><span>RESTful API Development</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-head"><span>System Security / RBAC</span><span class="skill-pct">83%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="83"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-head"><span>JavaScript</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-head"><span>Flutter / Mobile (Dart)</span><span class="skill-pct">75%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-head"><span>Python / Java</span><span class="skill-pct">72%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="72"></div></div>
+        </div>
+      </div>
+      <div class="skill-tags-section">
+        <div class="skill-tags-title">Tools & Platforms</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Git / GitHub</span>
+          <span class="skill-tag">XAMPP</span>
+          <span class="skill-tag">PhpStorm</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Android Studio</span>
+          <span class="skill-tag">Firebase</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">Canva</span>
+          <span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">Tailwind CSS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="services-list">
+      <div class="service-item">
+        <div class="service-num">01</div>
+        <div>
+          <div class="service-name">Backend Development</div>
+          <div class="service-desc">Building robust server-side logic, scalable database architecture, and secure RESTful APIs with PHP & Laravel.</div>
+        </div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">02</div>
+        <div>
+          <div class="service-name">System Security</div>
+          <div class="service-desc">Implementing RBAC, multi-level auth, SQL injection prevention, and ensuring data integrity across systems.</div>
+        </div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">03</div>
+        <div>
+          <div class="service-name">Mobile Development</div>
+          <div class="service-desc">Cross-platform apps using Flutter & Android Studio with Firebase integration and real-time data sync.</div>
+        </div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">04</div>
+        <div>
+          <div class="service-name">Full-stack Web Systems</div>
+          <div class="service-desc">End-to-end web systems from database design to responsive frontend with HTML5, CSS3 & JavaScript.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+  <div class="about-visual">
+    <div class="about-img-frame">
+      <div style="width:100%;height:100%;background:linear-gradient(160deg,#1a1200,#0e0e0e);display:flex;align-items:center;justify-content:center">
+        <div style="font-family:'Bebas Neue';font-size:9rem;color:rgba(255,168,0,0.07);letter-spacing:-.1em;user-select:none">JKA</div>
+      </div>
+    </div>
+    <div class="about-accent">NU LIPA · 2026</div>
+  </div>
+  <div class="about-content">
+    <div class="section-tag">About Me</div>
+    <div class="section-title">THE DEV<br>BEHIND<br>THE <span style="color:var(--gold)">CODE</span></div>
+    <p class="about-bio">I'm Jan Keith A. Ayala, a 4th-year IT student at National University Lipa, born December 13, 2003, from Nasugbu, Batangas. I specialize in Backend Development and System Security — building applications that are both powerful and secure.</p>
+    <p class="about-bio">I've led backend architecture on real-world systems — from health resource management platforms to gym and e-commerce systems — always prioritizing data integrity, scalable design, and security best practices.</p>
+    <p class="about-bio">I recently completed 400 hours of OJT at The Farm at San Benito as an IT Support Intern and participated in Microsoft Imagine Cup 2024 as a mobile developer. Currently seeking internship opportunities.</p>
+    <div class="about-chips">
+      <span class="chip">PHP</span>
+      <span class="chip">Laravel</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">Java</span>
+      <span class="chip">Python</span>
+      <span class="chip">Dart</span>
+      <span class="chip">Flutter</span>
+      <span class="chip">MySQL</span>
+      <span class="chip">REST API</span>
+      <span class="chip">RBAC</span>
+      <span class="chip">HTML5</span>
+      <span class="chip">Tailwind</span>
+    </div>
+    <div style="margin-top:2.5rem">
+      <a class="btn-primary" href="mailto:ayalakenji@gmail.com">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience reveal" id="experience">
+  <div class="section-tag">Experience</div>
+  <div class="section-title">MY<br>JOURNEY</div>
+  <div class="exp-list">
+    <div class="exp-item">
+      <div class="exp-year">2025<br>—<br>2026</div>
+      <div>
+        <div class="exp-title">IT Support Intern (OJT)</div>
+        <div class="exp-company">The Farm at San Benito · 400 Hours</div>
+        <div class="exp-desc">Provided hands-on support in system setup, hardware and software installation, device configuration, and basic network troubleshooting to ensure smooth daily IT operations.</div>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-year">2024</div>
+      <div>
+        <div class="exp-title">Microsoft Imagine Cup — Participant</div>
+        <div class="exp-company">iPAWS: Pet AI-Powered Wearable System</div>
+        <div class="exp-desc">Co-developed an Android application implementing a Social Media module, AI Chatbot interface, and backend logic for activity tracking. Managed data flow between mobile frontend and AI backend.</div>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-year">2022<br>—<br>2026</div>
+      <div>
+        <div class="exp-title">BS Information Technology</div>
+        <div class="exp-company">National University Lipa</div>
+        <div class="exp-desc">Specializing in Backend Development and System Security. Built multiple full-stack systems as academic projects and participated in national competitions as lead developer.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact reveal" id="contact">
+  <div>
+    <div class="section-tag">Contact</div>
+    <div class="contact-heading">LET'S<br>WORK<br>TO<span>GETHER</span></div>
+    <p class="contact-sub">Open for internship opportunities, freelance projects, and collaborations. Let's build something great.</p>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:ayalakenji@gmail.com">
+        <span class="contact-link-label">Email</span>
+        <span class="contact-link-val">ayalakenji@gmail.com</span>
+        <span class="contact-link-arr">↗</span>
+      </a>
+      <a class="contact-link" href="tel:+639303017946">
+        <span class="contact-link-label">Phone</span>
+        <span class="contact-link-val">+63 930 301 7946</span>
+        <span class="contact-link-arr">↗</span>
+      </a>
+      <a class="contact-link" href="#">
+        <span class="contact-link-label">GitHub</span>
+        <span class="contact-link-val">github.com/ayalakenji</span>
+        <span class="contact-link-arr">↗</span>
+      </a>
+      <a class="contact-link" href="#">
+        <span class="contact-link-label">Location</span>
+        <span class="contact-link-val">Nasugbu, Batangas, PH</span>
+        <span class="contact-link-arr">↗</span>
+      </a>
+    </div>
+  </div>
+  <div class="contact-form">
+    <div class="form-row">
+      <div class="form-field">
+        <label class="form-label">First Name</label>
+        <input class="form-input" type="text" placeholder="John" />
+      </div>
+      <div class="form-field">
+        <label class="form-label">Last Name</label>
+        <input class="form-input" type="text" placeholder="Doe" />
+      </div>
+    </div>
+    <div class="form-field">
+      <label class="form-label">Email</label>
+      <input class="form-input" type="email" placeholder="john@company.com" />
+    </div>
+    <div class="form-field">
+      <label class="form-label">Subject</label>
+      <input class="form-input" type="text" placeholder="Internship / Project Inquiry" />
+    </div>
+    <div class="form-field">
+      <label class="form-label">Message</label>
+      <textarea class="form-textarea" placeholder="Tell me about the opportunity or project..."></textarea>
+    </div>
+    <button class="btn-primary" style="align-self:flex-start">Send Message →</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">JKA.DEV</div>
+  <div class="footer-copy">© 2026 Jan Keith A. Ayala · Nasugbu, Batangas</div>
+  <div class="footer-socials">
+    <a class="social-link" href="mailto:ayalakenji@gmail.com" title="Email">@</a>
+    <a class="social-link" href="#" title="GitHub">GH</a>
+    <a class="social-link" href="#" title="LinkedIn">LI</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
